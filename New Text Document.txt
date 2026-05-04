@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The CookinWitPrime Menu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(to bottom, #e6f7ff, #f5f5ff);
+      color: #222;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    .promo {
+      background: #fff3b0;
+      padding: 10px;
+      display: inline-block;
+      margin-top: 10px;
+      border-radius: 10px;
+    }
+
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .menu {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .item {
+      background: white;
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .pay {
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px;
+      margin: 5px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+    }
+
+    .cashapp { background: green; }
+    .zelle { background: blue; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>The CookinWitPrime Menu</h1>
+  <div class="promo">10% Promo Until June 1st</div>
+</header>
+
+<div class="pricing">
+  <div class="card">1 Plate - $25</div>
+  <div class="card">2 Plates - $35</div>
+  <div class="card">3 Plates - $40</div>
+  <div class="card">Full Pan - $60</div>
+  <div class="card">Extra Pan +$20</div>
+  <div class="card">Catering - $300</div>
+</div>
+
+<div class="menu">
+
+  <div class="item">
+    <h3>Peach Cobbler Cinnamon Rolls</h3>
+    <p>Peaches, cinnamon dough, glaze</p>
+    <div class="pay">
+      <a class="btn cashapp" href="https://cash.app/$hahaing30">Cash App</a>
+      <a class="btn zelle">Zelle: 713-502-7552</a>
+    </div>
+  </div>
+
+  <div class="item">
+    <h3>Honey-Lacquered Lamb Cutlets</h3>
+    <p>Lamb, honey glaze, parmesan mash, asparagus</p>
+  </div>
+
+  <div class="item">
+    <h3>Royal Cream Butter Chicken</h3>
+    <p>Creamy butter sauce chicken</p>
+  </div>
+
+  <div class="item">
+    <h3>Essential Bourbon Chicken</h3>
+    <p>Bourbon glaze chicken</p>
+  </div>
+
+  <div class="item">
+    <h3>Cajun Silk Alfredo</h3>
+    <p>Cajun chicken alfredo pasta</p>
+  </div>
+
+  <div class="item">
+    <h3>Perfected Beef Wraps</h3>
+    <p>Seasoned beef wraps</p>
+  </div>
+
+  <div class="item">
+    <h3>Marry Me Chicken</h3>
+    <p>Creamy sun-dried tomato chicken</p>
+  </div>
+
+  <div class="item">
+    <h3>Soul And Silk Chicken</h3>
+    <p>Stuffed Cornish hen, sweet yams, mac & cheese</p>
+  </div>
+
+</div>
+
+<footer>
+  Cash App: $hahaing30 | Zelle: 713-502-7552 (Jaheem Mitcham)
+</footer>
+
+</body>
+</html>
